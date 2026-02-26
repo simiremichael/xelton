@@ -96,7 +96,7 @@ const ContentContainer = styled.div<{ key?: number }>`
   gap: 2rem;
   max-width: 600px;
   animation: fadeIn 1s cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
-  
+
   @keyframes fadeIn {
     from {
       opacity: 0;
@@ -126,7 +126,7 @@ const Badge = styled.div`
   font-size: 0.9rem;
   font-weight: 500;
   animation: zoomIn 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94) 0.2s both;
-  
+
   @keyframes zoomIn {
     from {
       opacity: 0;
@@ -167,7 +167,7 @@ const MainHeading = styled.h1`
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
-  
+
   @keyframes zoomIn {
     from {
       opacity: 0;
@@ -193,7 +193,7 @@ const SubHeading = styled.p`
   margin: 0;
   max-width: 500px;
   animation: fadeIn 1.2s cubic-bezier(0.25, 0.46, 0.45, 0.94) 0.6s both;
-  
+
   @keyframes fadeIn {
     from {
       opacity: 0;
