@@ -164,7 +164,7 @@ const ValuesCard = styled.div`
   }
 `;
 
-const ValuesTitle = styled.h3`
+const ValuesTitle = styled.h2`
   color: #fff;
   font-family: "Puritan", sans-serif;
   font-size: 2rem;

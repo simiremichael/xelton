@@ -346,7 +346,7 @@ function Contact({ formData, setFormData, sendEmail, form }: ContactProps) {
                 <Label>Email</Label>
                 <StyledTextField
                   required
-                  name="user_email"
+                  name="email"
                   type="email"
                   label="Enter your email address"
                   value={formData.email}

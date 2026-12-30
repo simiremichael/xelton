@@ -11,6 +11,9 @@ const HeaderContainer = styled.div`
   height: auto;
   flex-shrink: 0;
   fill: linear-gradient(180deg, #1c2238 0%, #050507 100%);
+  /* Keeps the page title clear of the fixed navbar. */
+  padding-top: 76px;
+  background: linear-gradient(#1c2238, #1c2238) top / 100% 77px no-repeat;
 `;
 const Svg = styled.svg`
   top: 0;
@@ -18,7 +21,7 @@ const Svg = styled.svg`
     height: 113px;
   }
 `;
-const Heading = styled.h2`
+const Heading = styled.h1`
   color: #fff;
   font-family: Puritan;
   font-size: 38px;

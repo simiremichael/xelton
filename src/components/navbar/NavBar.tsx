@@ -37,7 +37,7 @@ const Logo = styled.img`
   flex-shrink: 0;
 `;
 
-const LogoText = styled.h1`
+const LogoText = styled.span`
   font-family: 'Slabo 27px', serif;
   font-size: 1.2rem;
   font-weight: 400;

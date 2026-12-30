@@ -96,7 +96,7 @@ const StyledLink = styled(NavLink)`
   }
 `;
 
-const LogoText = styled.h2`
+const LogoText = styled.span`
   font-family: "Slabo 27px", serif;
   font-size: 1.6rem;
   font-weight: 400;
@@ -383,7 +383,7 @@ function Footer() {
                     <TwitterIcon />
                   </SocialIcon>
                   <SocialIcon
-                    href="https://www.linkedin.com/company/xeltontechs/?viewAsMember=true"
+                    href="https://www.linkedin.com/company/xeltontechs/"
                     aria-label="LinkedIn"
                   >
                     <LinkedInIcon />

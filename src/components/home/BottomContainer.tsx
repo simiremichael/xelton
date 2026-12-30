@@ -341,7 +341,7 @@ function BottomContainer({
           <Grid item lg={6} md={6} sm={12} xs={12} order={{ xs: 1, md: 2 }}>
             <ImageContainer>
               <GlowEffect />
-              <Image src={img} alt="Ready to innovate" />
+              <Image src={img} alt="Ready to innovate" loading="lazy" />
             </ImageContainer>
           </Grid>
         </Grid>

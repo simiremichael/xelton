@@ -87,7 +87,7 @@ const Section = styled.div<{ index?: number }>`
   }
 `;
 
-const SectionTitle = styled.h3`
+const SectionTitle = styled.h2`
   color: #fff;
   font-family: "Puritan", sans-serif;
   font-size: 1.4rem;
@@ -347,7 +347,7 @@ function Privacy({ formData, setFormData, sendEmail, form }: PrivacyProps) {
 
           <LastUpdated>
             <UpdateText>
-              Last Updated: {new Date().toLocaleDateString()}
+              Last Updated: August 15, 2025
             </UpdateText>
           </LastUpdated>
         </ContentCard>

@@ -154,7 +154,7 @@ const ContentIcon = styled.img`
   }
 `;
 
-const MainHeading = styled.h1`
+const MainHeading = styled.h2`
   color: #fff;
   font-family: "Puritan", sans-serif;
   font-size: clamp(2.5rem, 5vw, 4rem);
@@ -319,9 +319,13 @@ function TopContainer({ formData, setFormData, sendEmail, form }: HomeProps) {
         form={form}
       />
       <StyledContainer>
+        {/* The slide titles rotate, so the page needs one stable h1. */}
+        <h1 className="sr-only">
+          Software Development Company in Lagos, Nigeria
+        </h1>
         <ContentContainer key={currentImageIndex}>
           <Badge>
-            <ContentIcon src={ellipse} />
+            <ContentIcon src={ellipse} alt="" />
             {currentSlide.badge}
           </Badge>
           <MainHeading>{currentSlide.title}</MainHeading>

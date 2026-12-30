@@ -2,7 +2,7 @@ import styled from "@emotion/styled";
 import Box from "@mui/material/Box";
 import Container from "@mui/material/Container";
 
-import whyGif from "../../assets/why-gif.gif";
+import whyImage from "../../assets/why-choose-us.webp";
 
 const StyledBox = styled(Box)`
   position: relative;
@@ -285,7 +285,7 @@ function WhyChooseUs() {
   return (
     <StyledBox
       style={{
-        backgroundImage: `url(${whyGif})`,
+        backgroundImage: `url(${whyImage})`,
       }}
     >
       <StyledContainer>
